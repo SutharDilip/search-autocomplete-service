@@ -1,0 +1,26 @@
+{
+    "name": "search-autocomplete-service",
+    "version": "1.0.0",
+    "description": "High-performance search autocomplete engine using Trie data structures and Redis Sorted Sets for real-time Top-K ranking. Designed for FAANG-scale search suggestions.",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "test": "jest",
+        "dev": "ts-node src/server.ts"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "ioredis": "^5.3.2",
+        "lodash": "^4.17.21"
+    },
+    "devDependencies": {
+        "@types/express": "^4.17.21",
+        "@types/jest": "^29.5.10",
+        "@types/lodash": "^4.14.202",
+        "@types/node": "^20.10.0",
+        "jest": "^29.7.0",
+        "ts-jest": "^29.1.0",
+        "ts-node": "^10.9.1",
+        "typescript": "^5.3.2"
+    }
+}
